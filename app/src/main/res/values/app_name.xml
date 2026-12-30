@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Elite</string>
+    <string name="elite_version" translatable="false">%1$s | %2$s</string>
+    <string name="elite_origin">Elite is based on Mochy Music by realidkroo.\nhttps://github.com/realidkroo/mochy-music</string>
+    <string name="elite_updates_unavailable">This build of Elite does not support in-app updates.</string>
+    <string name="elite_about_section">About Elite</string>
+    <string name="elite_developer">Elite developer: darwinsin</string>
+    <string name="elite_manage_profiles">Manage profiles</string>
+    <string name="elite_monthly_recap">Monthly recap</string>
+</resources>

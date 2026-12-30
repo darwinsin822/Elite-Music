@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_hero_rewrap_title">Ya llegó tu Rewrap anual</string>
+    <string name="ui_hero_summon_speed_dial">Mostrar accesos rápidos</string>
+    <string name="ui_search_history">Buscar algo que escuchaste</string>
+    <string name="ui_search_in">Buscar en %1$s</string>
+    <string name="ui_local_playlist">Lista de reproducción local</string>
+    <string name="ui_account_guest">Invitado</string>
+    <string name="ui_library_shelf_local">Local</string>
+    <string name="ui_library_shelf_cached">En caché</string>
+    <string name="ui_library_shelf_downloaded">Descargadas</string>
+    <string name="ui_local_liked_songs">Canciones locales que te gustan</string>
+    <string name="ui_cached_liked_songs">Canciones en caché que te gustan</string>
+    <string name="ui_recently_added">Añadidas recientemente</string>
+    <string name="ui_import_order">Orden de importación</string>
+    <string name="ui_search_cached_songs">Buscar canciones en caché</string>
+    <string name="ui_search_top_songs">Buscar entre tus canciones más escuchadas</string>
+    <string name="ui_layout_grid">Cuadrícula</string>
+    <string name="ui_layout_list">Lista</string>
+    <string name="ui_in_this_playlist">En esta lista · %1$s</string>
+    <string name="ui_discord_placeholder_example">{name} de {artist} en {album}</string>
+    <string name="ui_service_rotation_title">Tu rotación de %1$s</string>
+    <string name="ui_service_favorites_title">Tus favoritas de %1$s de todos los tiempos</string>
+    <string name="ui_time_mornings">mañanas</string>
+    <string name="ui_time_afternoons">tardes</string>
+    <string name="ui_time_evenings">noches</string>
+    <string name="ui_time_nights">madrugadas</string>
+    <plurals name="ui_items_count">
+        <item quantity="one">%1$d elemento</item>
+        <item quantity="other">%1$d elementos</item>
+    </plurals>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="terms_of_use_title">Términos de uso</string>
+    <string name="terms_of_use_body">Elite es una aplicación gratuita y de código abierto basada en Mochy Music de realidkroo (https://github.com/realidkroo/mochy-music), hecha por la comunidad para que cualquiera pueda leer su código, ver cómo funciona y sugerir cambios. Es una app de terceros: no está hecha, afiliada ni respaldada por ningún servicio de música, sello discográfico o artista cuyo contenido veas en ella. Elite no aloja, guarda ni posee música, videos, letras ni portadas. Todo lo que reproduces viene de servicios externos y sus dueños conservan todos los derechos. Tú eres responsable del uso que haces de Elite, así que respeta las leyes de tu país y las reglas de cada servicio que conectes. Elite se entrega tal cual, sin garantías. Las cosas pueden fallar, los servicios pueden cambiar y no somos responsables de pérdidas o problemas derivados de su uso. Tu biblioteca, ajustes e historial se quedan en tu teléfono, y no vendemos tus datos ni registramos lo que escuchas. Estos términos pueden cambiar a medida que Elite crece; si cambian, te los mostraremos de nuevo. Al usar Elite, aceptas todo lo anterior.</string>
+    <string name="terms_of_use_accept">Entendido</string>
+</resources>

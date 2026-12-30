@@ -1,0 +1,10 @@
+Elite derives from Mochy Music by realidkroo and contributors.
+https://github.com/realidkroo/mochy-music
+Base: mochy-10.5.0 (2f5b168ebb3bd595570271712cf32a6af675c806)
+
+The fork changes the app identity and update availability.
+See LICENSE, README.md and app/src/main/assets/licenses/third_party_notices.txt
+for license terms, inherited credits and third-party notices.
+
+Elite Music is maintained by darwinsin (github.com/darwinsin822/Elite-Music).
+The original Mochy Music copyright notices, GPL-3.0 license and all third-party credits remain in effect.

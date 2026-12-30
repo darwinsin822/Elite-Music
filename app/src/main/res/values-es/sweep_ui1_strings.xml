@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sweep_ui1_creators_two">%1$s y %2$s</string>
+    <string name="sweep_ui1_creators_more">%1$s, %2$s y %3$d más</string>
+    <string name="sweep_ui1_artist_albums_title">%1$s álbumes</string>
+    <string name="sweep_ui1_artist_songs_in_library">%1$s en tu biblioteca</string>
+    <string name="sweep_ui1_reading_source_playlist">Leyendo la lista %1$s…</string>
+    <string name="sweep_ui1_link_source">enlace</string>
+    <string name="sweep_ui1_reading_file">Leyendo el archivo…</string>
+    <string name="sweep_ui1_file_too_big">El archivo es demasiado grande para ser una lista exportada.</string>
+    <string name="sweep_ui1_no_songs_in_file">No hay canciones en el archivo. Debe incluir una fila de encabezados con al menos la columna «Track name».</string>
+    <string name="sweep_ui1_couldnt_read_csv">No se pudo leer el archivo. Comprueba que sea una exportación en formato .csv.</string>
+    <string name="sweep_ui1_couldnt_open_file">No se pudo abrir el archivo</string>
+    <string name="sweep_ui1_couldnt_write_file">No se pudo escribir el archivo</string>
+    <string name="sweep_ui1_export_done">Se exportaron %1$d canciones que te gustan y %2$d listas de reproducción (%3$d canciones).</string>
+    <string name="sweep_ui1_export_failed">Error al exportar: %1$s</string>
+    <string name="sweep_ui1_artist_highlight">Destacado</string>
+    <string name="sweep_ui1_release_single">Sencillo</string>
+    <string name="sweep_ui1_ipod_album_load_failed">No se pudo cargar el álbum. Revisa tu conexión.</string>
+    <string name="sweep_ui1_genre_chill">Música tranquila y sin prisas: electrónica lenta, indie suave, soul relajado y ritmos lo-fi. Nació en las salas de descanso de las discotecas de los noventa, donde los DJ ponían música más pausada junto a la pista de baile.</string>
+    <string name="sweep_ui1_genre_commute">Música para el trayecto: ritmos constantes y estribillos pegadizos que se oyen incluso con tráfico y auriculares sencillos. Predominan el pop, el hiphop y las canciones conocidas que no exigen demasiada atención.</string>
+    <string name="sweep_ui1_genre_energize">Canciones llenas de energía para levantar el ánimo: música de baile, pop punk, electrónica de grandes festivales y hiphop rápido. Ritmos ágiles, producción brillante y estribillos que llegan pronto.</string>
+    <string name="sweep_ui1_genre_feel_good">Música cálida y alegre en tonalidades mayores: soul, funk, disco y pop de todas las décadas. Más que un género, es una garantía de buen humor.</string>
+    <string name="sweep_ui1_genre_focus">Música de fondo para concentrarte: ambient, clásica contemporánea, hiphop instrumental y electrónica minimalista. Casi no hay voces, para que la letra no te distraiga al leer o escribir.</string>
+    <string name="sweep_ui1_genre_gaming">Música para largas sesiones de juego: electrónica, synthwave, metal, phonk y bandas sonoras orquestales. Mantiene la intensidad durante horas sin exigir toda tu atención.</string>
+    <string name="sweep_ui1_genre_party">Música para la pista de baile: house, hiphop, ritmos latinos, afrobeats y éxitos del pop que todos pueden cantar. Una selección para compartir a todo volumen.</string>
+    <string name="sweep_ui1_genre_romance">Canciones lentas sobre el deseo y el amor, desde el soul clásico y el quiet storm hasta el R&amp;B actual y las baladas de cantautor. Del doo-wop de los cincuenta y Motown al pop casero de hoy.</string>
+    <string name="sweep_ui1_genre_sad">Música para acompañar la tristeza: baladas, canciones de desamor, slowcore e indie melancólico. Tonalidades menores, ritmos lentos y letras que dejan preguntas abiertas.</string>
+    <string name="sweep_ui1_genre_sleep">Sonidos tranquilos, lentos y casi sin percusión: ambient, piano, cuerdas suaves y texturas naturales. Siguen la propuesta de Brian Eno en Music for Airports (1978): música que puede pasar inadvertida o captar tu interés.</string>
+    <string name="sweep_ui1_genre_workout">Música para entrenar, normalmente entre 120 y 150 pulsaciones por minuto, un ritmo habitual al correr. Hiphop, EDM, rock duro y drill para mantener el paso.</string>
+    <string name="sweep_ui1_genre_african">Un continente de sonidos: afrobeats de Lagos y Acra, amapiano sudafricano, highlife, soukous y el afrobeat de Fela Kuti, con sus metales y su mensaje político en la Nigeria de los setenta.</string>
+    <string name="sweep_ui1_genre_arabic">Del tarab orquestal de Umm Kulthum y Abdel Halim Hafez al pop moderno del Golfo y el mahraganat egipcio. Se basa en el maqam, un sistema modal con intervalos menores que el semitono occidental.</string>
+    <string name="sweep_ui1_genre_blues">Nació en el delta del Misisipi hacia 1900 a partir de cantos de trabajo, llamadas del campo y espirituales. Sus doce compases, notas de blues y juegos de pregunta y respuesta sentaron las bases del jazz, el R&amp;B y el rock and roll.</string>
+    <string name="sweep_ui1_genre_bollywood_indian">La música de cine como fenómeno popular: cantantes de doblaje, grandes arreglos y canciones para la pantalla, junto con la música clásica indostaní y carnática, el bhangra y el pop independiente de la India.</string>
+    <string name="sweep_ui1_genre_country">Música popular del sur rural de Estados Unidos. Sus raíces se remontan a los conjuntos de cuerda de los años veinte y las sesiones de Bristol de 1927 con Jimmie Rodgers y la familia Carter. Historias en lenguaje sencillo, del honky-tonk al country de estadio.</string>
+    <string name="sweep_ui1_genre_dance_electronic">Música hecha con máquinas para pistas llenas de gente. Del house de Chicago y el techno de Detroit de los ochenta al rave, trance, garage, dubstep y los sonidos de los festivales actuales.</string>
+    <string name="sweep_ui1_genre_decades">El catálogo por épocas. Cada década reúne tanto los éxitos del momento como las canciones que perduraron. Una forma de recordar y de escuchar cómo cambian los gustos.</string>
+    <string name="sweep_ui1_genre_family">Música para escuchar en familia: bandas sonoras, canciones para cantar juntos y pop que pueden disfrutar personas de todas las edades.</string>
+    <string name="sweep_ui1_genre_folk_acoustic">Canciones de voz e instrumentos acústicos, desde las baladas tradicionales y el resurgimiento de los sesenta con Dylan, Baez y Nick Drake hasta los cantautores actuales. Primero la letra y después el arreglo.</string>
+    <string name="sweep_ui1_genre_hip_hop">Nació en las fiestas del Bronx de los setenta, donde DJ Kool Herc repetía fragmentos rítmicos de discos de funk. De sus cuatro elementos, rap, DJ, baile y grafiti, los dos primeros dieron lugar a una industria discográfica mundial.</string>
+    <string name="sweep_ui1_genre_indie_alternative">Lo que empezó fuera de las grandes discográficas se hizo popular: postpunk, rock universitario, música alternativa de los noventa e indie de los años dos mil. Primero lo definía el sello y después el sonido.</string>
+    <string name="sweep_ui1_genre_j_pop">El pop japonés tiene un universo propio: grupos de ídolos, canciones de anime y series, el regreso del city pop de los ochenta y un mercado nacional con espacio para un sonido propio.</string>
+    <string name="sweep_ui1_genre_jazz">Nueva Orleans, principios del siglo XX: el blues y el ragtime se encuentran con las bandas de metales. La improvisación sigue en el centro del swing, el bebop, el jazz modal, el free jazz y la fusión.</string>
+    <string name="sweep_ui1_genre_k_pop">El pop surcoreano combina una formación artística intensiva con pop occidental, hiphop, R&amp;B, coreografías y una gran producción visual. Desde alrededor de 2010 se ha extendido por todo el mundo.</string>
+    <string name="sweep_ui1_genre_latin">Reguetón, salsa, bachata, cumbia, regional mexicano y pop latino. Tradiciones del Caribe, Sudamérica y México que hoy ocupan un lugar habitual en las listas mundiales.</string>
+    <string name="sweep_ui1_genre_metal">Más pesado, potente y rápido que el blues rock del que surgió. En 1970, Black Sabbath bajó la afinación para crear un sonido amenazante. Después llegaron el thrash, death, black, doom y metalcore.</string>
+    <string name="sweep_ui1_genre_pop">La música popular del momento. La define su intención de llegar al mayor público posible con melodías pegadizas e ideas que toma de otros géneros.</string>
+    <string name="sweep_ui1_genre_rnb_soul">Del rhythm and blues de los cuarenta al soul, que llevó las técnicas vocales del góspel a canciones seculares en Motown, Stax y Filadelfia. El R&amp;B actual conserva esa tradición sobre bases más lentas y electrónicas.</string>
+    <string name="sweep_ui1_genre_reggae">Jamaica, finales de los sesenta: el ska y el rocksteady bajaron el ritmo, el acento pasó al contratiempo y el bajo cobró protagonismo. De aquí nacieron el dub y la cultura de la remezcla.</string>
+    <string name="sweep_ui1_genre_rock">La guitarra eléctrica en el centro de la música popular, desde el rock and roll de los cincuenta hasta la invasión británica, el rock duro, el punk y el rock alternativo. Un género tan amplio como inconfundible.</string>
+    <string name="sweep_ui1_genre_soundtracks_musicals">Música al servicio de una historia: partituras de cine, musicales de teatro y bandas sonoras de videojuegos. Se compone para acompañar imágenes y tramas, por eso se escucha de otra manera por separado.</string>
+    <string name="sweep_ui1_genre_fallback">Listas, álbumes y artistas destacados en %1$s.</string>
+    <plurals name="sweep_ui1_track_count">
+        <item quantity="one">%1$d pista</item>
+        <item quantity="other">%1$d pistas</item>
+    </plurals>
+</resources>

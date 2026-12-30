@@ -1,0 +1,18 @@
+Elite is an independent Android music player built on Mochy Music by realidkroo.
+https://github.com/realidkroo/mochy-music
+
+<br><b>Features:</b>
+
+- Play songs from YT/YT Music without ads
+- Background playback
+- Search songs, videos, albums, and playlists from YouTube Music
+- Library management
+- Cache and download songs for offline playback
+- Synchronized lyrics
+- Skip silence
+- Audio normalization
+- Dynamic theme
+- Localization
+- Android Auto support
+- Personalized quick picks
+- Material 3

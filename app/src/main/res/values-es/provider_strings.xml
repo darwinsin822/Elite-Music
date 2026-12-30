@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="module_domains">Acceso de red a %1$s</string>
+    <string name="module_key_change">La clave de firma ha cambiado. Continúa solo si confías en la nueva huella digital.\n%1$s</string>
+    <string name="module_search_failed">Este proveedor no pudo cargar los resultados.</string>
+    <string name="module_upgraded">Reproduciendo %1$s desde %2$s</string>
+    <string name="module_traffic">Actividad de red reciente</string>
+    <string name="module_traffic_empty">No se registraron solicitudes en esta sesión</string>
+    <string name="module_support_title">Apoyar a %1$s</string>
+    <string name="module_support_visit">Visitar %1$s</string>
+    <string name="module_support_mute">Dejar de recibir recordatorios</string>
+    <string name="module_support_later">Quizá más tarde</string>
+    <string name="module_review_needed">Revisa los nuevos permisos de este módulo antes de actualizarlo.</string>
+    <string name="module_auto_web">Aplicar automáticamente las actualizaciones aprobadas</string>
+    <string name="module_network_permissions">Sitios web permitidos</string>
+    <string name="module_allow_host">¿Permitir el acceso a %1$s?</string>
+    <string name="module_allow_host_detail">%1$s podría enviar tus búsquedas, los datos de las canciones y los ajustes del módulo a %2$s. Autoriza solo sitios que reconozcas. Puedes revocar el permiso aquí más adelante.</string>
+    <string name="module_approve_host">Permitir este sitio web</string>
+    <string name="module_script_isolated">Se ejecuta en un proceso aislado de Android. El acceso a los archivos de Elite y a las bibliotecas nativas está bloqueado.</string>
+    <string name="module_script_cert">Certificado del autor\n%1$s</string>
+    <string name="module_no_network">No hay sitios web autorizados. Puedes revisar las solicitudes HTTPS bloqueadas en la página del módulo.</string>
+    <string name="module_script_incompatible">Este ZIP no se puede ejecutar de forma aislada. Necesita un identificador de módulo único, nombres de sitios web exactos y código compatible con Android sin bibliotecas nativas ni efectos de audio.</string>
+    <string name="module_unsigned_hash">Archivo sin verificar · SHA-256\n%1$s</string>
+    <string name="module_identity_change">La clave de firma o el archivo sin firmar ha cambiado. Verifica la huella digital con el desarrollador antes de continuar.</string>
+    <string name="module_untrusted_detail">%1$s se ejecuta de forma aislada. Puede compartir los datos que introduzcas y detalles de lo que escuchas con los sitios autorizados. Nunca introduzcas tu contraseña de Elite.</string>
+    <string name="module_continue">Continuar</string>
+    <string name="module_accept_risk">aceptar el riesgo</string>
+    <string name="module_allow_scripts">permitir scripts</string>
+    <string name="module_grant_week">¿Permitir scripts no confiables durante una semana? Después, Elite dejará de ejecutarlos hasta que vuelvas a autorizarlos.</string>
+    <string name="module_grant_ongoing">¿Permitir scripts no confiables hasta que desactives esta opción en Seguridad y privacidad? Los scripts ya aprobados podrán volver a ejecutarse.</string>
+    <string name="module_kind">Tipo de módulo</string>
+    <string name="module_requested_access">Sitios web solicitados</string>
+    <string name="module_more_hosts">+ %1$d más</string>
+    <string name="module_review_add">¿Quieres añadir este módulo?</string>
+    <string name="module_review_update">¿Actualizar este módulo?</string>
+</resources>

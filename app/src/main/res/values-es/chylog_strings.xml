@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chylog_title">Chy’Logs</string>
+    <string name="chylog_app_info">Información de la aplicación</string>
+    <string name="chylog_version">VERSIÓN %1$s</string>
+    <string name="chylog_build">COMPILACIÓN N.º %1$s</string>
+    <string name="chylog_release_date">FECHA DE PUBLICACIÓN %1$s</string>
+    <string name="chylog_device">Dispositivo</string>
+    <string name="chylog_model">MODELO %1$s</string>
+    <string name="chylog_android">ANDROID %1$s (SDK %2$d)</string>
+    <string name="chylog_next_launch">Próximo inicio</string>
+    <string name="chylog_crash">CIERRE INESPERADO</string>
+    <string name="chylog_playback">REPRODUCCIÓN</string>
+    <string name="chylog_whole_app">TODA LA APLICACIÓN</string>
+    <string name="chylog_one_launch">SOLO EN EL PRÓXIMO INICIO</string>
+    <string name="chylog_on">ACTIVADO</string>
+    <string name="chylog_off">DESACTIVADO</string>
+    <string name="chylog_restart">REINICIAR ELITE</string>
+    <string name="chylog_logs">Registros</string>
+    <string name="chylog_empty">AÚN NO HAY REGISTROS</string>
+    <string name="chylog_clear">BORRAR TODO</string>
+    <string name="chylog_preparing">PREPARANDO…</string>
+    <string name="chylog_kind_app">APLICACIÓN</string>
+    <string name="chylog_kind_crash">CIERRE INESPERADO</string>
+    <string name="chylog_kind_native_crash">FALLO DEL CÓDIGO NATIVO</string>
+    <string name="chylog_kind_anr">SIN RESPUESTA</string>
+    <string name="chylog_kind_low_memory">POCA MEMORIA</string>
+    <string name="chylog_share_failed">No se pudo compartir este registro. Vuelve a intentarlo.</string>
+    <string name="settings_section_logs">Registros</string>
+</resources>

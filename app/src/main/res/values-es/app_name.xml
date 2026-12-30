@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="elite_origin">Elite se basa en Mochy Music de realidkroo.\nhttps://github.com/realidkroo/mochy-music</string>
+    <string name="elite_updates_unavailable">Esta versión de Elite no admite actualizaciones desde la aplicación.</string>
+    <string name="elite_about_section">Acerca de Elite</string>
+    <string name="elite_developer">Desarrollador de Elite: darwinsin</string>
+    <string name="elite_manage_profiles">Gestionar perfiles</string>
+    <string name="elite_monthly_recap">Resumen mensual</string>
+</resources>

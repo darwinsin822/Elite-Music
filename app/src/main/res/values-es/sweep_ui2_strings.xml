@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sweep2_shader_file_missing">%1$s no está en el módulo</string>
+    <string name="sweep2_shader_file_too_big">%1$s supera los %2$d KB</string>
+    <string name="sweep2_shader_error_prefix">%1$s: %2$s</string>
+    <string name="sweep2_shader_convert_failed">%1$s: no se pudo convertir el sombreador para esta versión de Android</string>
+    <string name="sweep2_shader_nested_inputs">%1$s: las entradas de sombreador anidadas requieren Android 13</string>
+    <string name="sweep2_update_github_unreachable">No se pudo conectar con GitHub</string>
+    <string name="sweep2_update_headline">¡Hay una actualización!</string>
+    <string name="sweep2_changelog_empty">No hay registro de cambios para esta versión.</string>
+    <string name="sweep2_onboarding_open_failed">No se pudo abrir el archivo.</string>
+    <string name="sweep2_onboarding_no_songs">El archivo no contiene canciones.</string>
+    <string name="sweep2_onboarding_read_failed">No se pudo leer el archivo. Comprueba que sea una copia de seguridad en formato .csv.</string>
+    <string name="sweep2_playlist_load_failed">No se pudo cargar la lista de reproducción</string>
+    <string name="sweep2_autoeq_db_unreachable">No se pudo conectar con la base de datos de AutoEQ</string>
+    <string name="sweep2_autoeq_load_failed">No se pudo cargar %1$s. Revisa tu conexión.</string>
+    <string name="sweep2_preview_unavailable">Vista previa de audio no disponible</string>
+    <string name="sweep2_preview_stream_failed">No se pudo cargar el audio de la vista previa</string>
+    <string name="sweep2_preview_timeout">Se agotó el tiempo de carga de la vista previa</string>
+    <string name="sweep2_preview_format_unavailable">El formato de audio de esta canción no admite vistas previas</string>
+    <string name="sweep2_preview_stopped">Vista previa detenida</string>
+    <string name="sweep2_unknown_song">Canción desconocida</string>
+    <string name="sweep2_import_reading_playlist">Leyendo «%1$s» en %2$s</string>
+    <string name="sweep2_playlist_not_in_library">Esa lista ya no está en tu biblioteca.</string>
+    <string name="sweep2_check_connection_retry">Revisa tu conexión y vuelve a intentarlo.</string>
+</resources>

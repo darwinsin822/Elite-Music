@@ -1,0 +1,30 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="112"
+    android:viewportHeight="112">
+    <!-- minimal line-art cat emblem for settings cards -->
+    <path
+        android:fillColor="#14FFFFFF"
+        android:pathData="M34,76 C34,55 45,42 56,38 L43,20 L61,31 C66,29 70,29 75,31 L93,20 L80,38 C91,42 102,55 102,76 C102,91 88,98 68,98 C48,98 34,91 34,76 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M34,76 C34,55 45,42 56,38 L43,20 L61,31 C66,29 70,29 75,31 L93,20 L80,38 C91,42 102,55 102,76 C102,91 88,98 68,98 C48,98 34,91 34,76 Z"
+        android:strokeColor="#B3FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M50,64 C53,60 58,60 61,64 M67,64 C70,60 75,60 78,64 M68,73 L73,73 M70.5,73 L70.5,77 M63,80 C67,83 74,83 78,80"
+        android:strokeColor="#CCFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M40,76 L20,72 M40,82 L22,86 M94,76 L106,72 M94,82 L104,86"
+        android:strokeColor="#80FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.2" />
+</vector>
