@@ -19,6 +19,20 @@
 - Paletas de Elite, portada adaptable, carátulas de alta calidad y ajustes traducidos al español.
 - Kuro Mix, ecualizador, temporizador para dormir, importación y copia de seguridad compatibles con las versiones anteriores.
 
+## Capturas de pantalla
+
+<p align="center">
+  <img src="docs/images/elite-inicio.jpg" alt="Inicio de Elite Music" width="260" />
+  <img src="docs/images/elite-explorar.jpg" alt="Explorar en Elite Music" width="260" />
+  <img src="docs/images/elite-biblioteca.jpg" alt="Biblioteca de Elite Music" width="260" />
+</p>
+
+<p align="center">
+  <img src="docs/images/elite-reproductor.jpg" alt="Reproductor de Elite Music" width="260" />
+  <img src="docs/images/elite-importar.jpg" alt="Importar música en Elite Music" width="260" />
+  <img src="docs/images/elite-ajustes.jpg" alt="Ajustes de Elite Music" width="260" />
+</p>
+
 ## Créditos y licencia
 
 Elite Music se distribuye bajo la licencia **GPL-3.0**. Está construido a partir de [Mochy Music](https://github.com/realidkroo/mochy-music) de realidkroo, que a su vez parte de ViviMusic y Metrolist. Los avisos de licencia y la lista completa de proyectos y personas que lo hicieron posible están en [LICENSE](LICENSE), [NOTICE](NOTICE) y en la sección de créditos de este README. Consulta también el bloque **Forking Mochy** más abajo, que se mantiene sin cambios.
